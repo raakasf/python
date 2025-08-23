@@ -4,3 +4,7 @@ numpy
 torch
 scikit-learn
 tensorflow
+statsmodels
+seaborn
+matplotlib
+transformers
