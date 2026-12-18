@@ -1,4 +1,5 @@
 def test(val, data={}):
+    print(data)
     data[val] = val
     return data
 
